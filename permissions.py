@@ -1,3 +1,6 @@
+# Fetch permissions for any google app
+# Author: Tanvir Hossain Dihan
+
 import json
 from google_play_scraper import permissions
 

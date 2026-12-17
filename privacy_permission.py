@@ -1,3 +1,6 @@
+# Fetch lines from privacy policy based on keywords from permission.
+# Author: Tanvir Hossain Dihan
+
 import re
 from bs4 import BeautifulSoup
 from google_play_scraper import app, permissions

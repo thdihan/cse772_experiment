@@ -1,3 +1,6 @@
+# Fetch privacy policy for any google app
+# Author: Tanvir Hossain Dihan
+
 import re
 from bs4 import BeautifulSoup
 from google_play_scraper import app
@@ -43,4 +46,4 @@ with open(output_file, 'w', encoding='utf-8') as f:
   f.write('=' * 60 + '\n\n')
   f.write(clean_text)
 
-print(f'Saved successfully to {output_file} ({len(clean_text)} characters)')``
+print(f'Saved successfully to {output_file} ({len(clean_text)} characters)')
