@@ -1,0 +1,17 @@
+{
+    "Microphone": [
+        "record audio"
+    ],
+    "Other": [
+        "Google Play license check",
+        "change your audio settings",
+        "control vibration",
+        "full network access",
+        "pair with Bluetooth devices",
+        "prevent device from sleeping",
+        "view network connections"
+    ],
+    "Uncategorized": [
+        "receive data from Internet"
+    ]
+}
